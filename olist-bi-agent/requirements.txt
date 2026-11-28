@@ -1,0 +1,11 @@
+langgraph 
+langchain-groq
+langchain-core 
+pydantic 
+sqlglot
+sqlalchemy
+psycopg2-binary
+pandas 
+matplotlib
+streamlit
+python-dotenv
